@@ -4,8 +4,10 @@ reportlab==4.2.2
 pytz==2023.3
 
 # New Requirements for webhook
-fastapi==0.111.0
-uvicorn==0.30.0
+Flask==3.0.3
+
+# fastapi==0.111.0
+# uvicorn==0.30.0
 
 
 # run this command before running the project:
@@ -17,4 +19,5 @@ uvicorn==0.30.0
 # pip install motor
 
 # pip install pymongo
+
 
