@@ -3,6 +3,11 @@ nltk==3.9.1
 reportlab==4.2.2
 pytz==2023.3
 
+# New Requirements for webhook
+fastapi==0.111.0
+uvicorn==0.30.0
+
+
 # run this command before running the project:
     # pip install -r requirements.txt
 
@@ -12,3 +17,4 @@ pytz==2023.3
 # pip install motor
 
 # pip install pymongo
+
